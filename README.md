@@ -2,7 +2,7 @@
 
 cs @ national university - laguna, currently in my senior year.
 
-right now i'm working through the devops path on boot.dev.
+devops intern @ civicom pacific corp.
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -19,4 +19,4 @@ right now i'm working through the devops path on boot.dev.
 
 <img src="dancing-gopher.gif" alt="dancing gopher">
 
-[portfolio](https://kylebenedict.tech) · [linkedin](https://linkedin.com/in/kylebreyes/) · [email](mailto:kbreyes.dev@gmail.com) · [boot.dev](https://www.boot.dev/u/shabbyphoto42)
+[portfolio](https://kylebenedict.tech) · [linkedin](https://linkedin.com/in/kylebreyes/) · [email](mailto:kbreyes.dev@gmail.com)
