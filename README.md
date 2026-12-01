@@ -1,3 +1,5 @@
+<div align="center">
+  
 ### kyle benedict reyes
 
 cs @ national university - laguna, currently in my senior year.
@@ -22,3 +24,4 @@ devops intern @ civicom pacific corp.
 [portfolio](https://kylebenedict.tech) · [linkedin](https://linkedin.com/in/kylebreyes/) · [email](mailto:kbreyes.dev@gmail.com)
 
 ![Visitors](https://komarev.com/ghpvc/?username=kaylubr&label=visitors&style=flat)
+</div>
